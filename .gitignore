@@ -1,0 +1,5 @@
+# downloaded Ghidra release + extracted tree + build logs are not part of the repo
+ghidra_*_PUBLIC*/
+*.zip
+*.log
+dl/
